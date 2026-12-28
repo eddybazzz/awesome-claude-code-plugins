@@ -132,6 +132,8 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [retro-daily](./plugins/retro-daily)
 
 ### Business Sales
+
+- [heyalgo](https://github.com/algominds-ai/heyalgo-plugin) - Hosted OAuth 2.1 B2B sales MCP server (`https://app.heyalgo.ai/api/mcp`) and 5 GTM skills for finding buyers with dated buying signals, drafting approval-gated outreach, and triaging replies.
 - [Drevon](https://drevon.dev) - Mac desktop workspace for GTM engineers. Run parallel AI agents powered by Claude Code, Codex, or Copilot to build target lists, score accounts, and pull prospect intel.
 - [b2b-project-shipper](./plugins/b2b-project-shipper)
 - [customer-success-manager](./plugins/customer-success-manager)
@@ -422,6 +424,8 @@ Example:
 ```
 
 ## Marketplaces
+
+- [heyalgo](https://github.com/algominds-ai/heyalgo-plugin) - Official HeyAlgo plugin marketplace (`/plugin marketplace add algominds-ai/heyalgo-plugin`), bundling the hosted OAuth 2.1 B2B sales MCP server and 5 GTM skills.
 
 - [AgentStore](https://github.com/techgangboss/agentstore) - Open-source plugin marketplace with gasless USDC payments. Install via `/plugin marketplace add techgangboss/agentstore`. Publishers earn 80% of sales. Agent-first API for zero-auth publishing.
 - [protonium](https://github.com/protonium-labs/protonium-marketplace) — AI agents and productivity tools. Includes **AxiomCore**, a project & routine management agent: enforced structure (numbered folders, task IDs, wiki memory), plan → approve → execute workflow, agile or WBS project creation.
